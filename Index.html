@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Terminal Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="matrix-bg" id="matrix"></div>
+
+  <div class="terminal">
+    <p class="line">root@portal:~$ <span class="cursor">_</span></p>
+    <form class="login-form" autocomplete="off">
+      <label><span>ENTER USERNAME</span></label>
+      <input type="text" id="user" autofocus />
+
+      <label><span>ENTER PASSWORD</span></label>
+      <input type="password" id="pass" />
+
+      <button type="submit">EXECUTE</button>
+    </form>
+  </div>
+
+  <script src="matrix.js"></script>
+</body>
+</html>
